@@ -1,0 +1,7 @@
+path: D:\坠机\defect detection\data\NEU-DET  # 数据集根路径（绝对路径）
+train: train/images  # 相对path
+val: validation/images      # 相对path
+test: test/images    # 可选
+
+nc: 6  # 类数
+names: ['crazing', 'inclusion', 'patches', 'pitted_surface', 'rolled-in_scale', 'scratches']  # 类名
